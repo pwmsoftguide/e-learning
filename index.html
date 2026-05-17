@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edudu - E-Learning For Kids</title>
+    <meta name="description" content="Giving every student the opportunity to access the best education and open the door to the world of knowledge.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: '#FAB900',
+              dark: '#1F1C14',
+              light: '#F9F9F9',
+              cream: '#FEF9E5',
+              accent: '#9B51E0',
+              coral: '#FF6652',
+            },
+            fontFamily: {
+              sans: ['Nunito', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body { background-color: #F9F9F9; color: #1F1C14; }
+      html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-brand selection:text-dark overflow-x-hidden">
+
+    <!-- Navigation Header -->
+    <header class="w-full bg-white flex justify-center py-6 shadow-sm sticky top-0 z-50">
+        <div class="max-w-[1200px] w-full px-6 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <span class="text-3xl font-extrabold text-brand flex items-center">
+                    <svg class="w-8 h-8 mr-2 text-brand" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zM12 20c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+                        <circle cx="9" cy="10" r="1.5" fill="#1F1C14"/>
+                        <circle cx="15" cy="10" r="1.5" fill="#1F1C14"/>
+                        <path d="M12 16c-1.5 0-2.5-1-2.5-1s1 2.5 2.5 2.5 2.5-2.5 2.5-2.5-1 1-2.5 1z" fill="#1F1C14"/>
+                    </svg>
+                    Edudu
+                </span>
+            </div>
+            <nav class="hidden md:flex gap-10 font-semibold text-dark">
+                <a href="#" class="hover:text-brand flex items-center transition-colors">Course 
+                    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </a>
+                <a href="#" class="hover:text-brand transition-colors">Teacher</a>
+                <a href="#" class="hover:text-brand transition-colors">How to use</a>
+                <a href="#" class="hover:text-brand transition-colors">About Us</a>
+            </nav>
+            <div class="flex items-center gap-6 font-semibold">
+                <a href="#" class="hover:text-brand transition-colors">Sign up</a>
+                <a href="#" class="bg-dark text-white px-8 py-3 rounded-full hover:bg-gray-800 transition-colors shadow-md">Log in</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="w-full flex justify-center pt-24 pb-20 bg-light overflow-hidden">
+        <div class="max-w-[1200px] w-full px-6 flex flex-col md:flex-row items-center relative">
+            <div class="md:w-1/2 z-10 text-center md:text-left">
+                <h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold leading-[1.1] mb-6">
+                    Knowledge Connection <br>
+                    <span class="text-brand">Open the Door to the Future</span>
+                </h1>
+                <p class="text-lg text-gray-600 mb-10 max-w-lg mx-auto md:mx-0">
+                    Giving every student the opportunity to access the best education and open the door to the world of knowledge.
+                </p>
+                <a href="#" class="inline-block bg-brand text-dark font-bold px-10 py-4 rounded-full text-lg hover:shadow-xl hover:bg-yellow-400 transition-all transform hover:-translate-y-1">
+                    Get started !
+                </a>
+            </div>
+            <div class="md:w-1/2 relative mt-16 md:mt-0 flex justify-center">
+                <div class="relative w-full aspect-square max-w-[500px]">
+                    <img src="assets/hero_girl_1778999802806.png" alt="Girl holding book" class="w-full h-full object-cover rounded-full shadow-2xl relative z-10 border-8 border-white">
+                    <div class="absolute inset-0 bg-brand rounded-full -translate-x-6 translate-y-6 -z-10 opacity-30 blur-2xl"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subjects Section -->
+    <section class="w-full flex justify-center py-24 bg-white">
+        <div class="max-w-[1200px] w-full px-6 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-6">Lessons revolve around 4 areas</h2>
+            <p class="text-gray-500 mb-16 max-w-2xl mx-auto text-lg">Diverse lessons around 4 subjects: Math, literature, English, drawing to help children develop comprehensively.</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Subject Card 1 -->
+                <div class="bg-light p-10 rounded-3xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col items-center cursor-pointer group border border-gray-100">
+                    <div class="w-24 h-24 rounded-2xl bg-blue-100 flex items-center justify-center text-blue-500 mb-8 group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300 shadow-sm">
+                        <svg class="w-12 h-12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold">Math</h3>
+                </div>
+                <!-- Subject Card 2 -->
+                <div class="bg-light p-10 rounded-3xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col items-center cursor-pointer group border border-gray-100">
+                    <div class="w-24 h-24 rounded-2xl bg-yellow-100 flex items-center justify-center text-brand mb-8 group-hover:scale-110 group-hover:-rotate-3 transition-transform duration-300 shadow-sm">
+                        <svg class="w-12 h-12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold">Literature</h3>
+                </div>
+                <!-- Subject Card 3 -->
+                <div class="bg-light p-10 rounded-3xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col items-center cursor-pointer group border border-gray-100">
+                    <div class="w-24 h-24 rounded-2xl bg-red-100 flex items-center justify-center text-coral mb-8 group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300 shadow-sm">
+                        <svg class="w-12 h-12" fill="currentColor" viewBox="0 0 24 24"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.15C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zM21 18.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold">English</h3>
+                </div>
+                <!-- Subject Card 4 -->
+                <div class="bg-light p-10 rounded-3xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col items-center cursor-pointer group border border-gray-100">
+                    <div class="w-24 h-24 rounded-2xl bg-green-100 flex items-center justify-center text-green-500 mb-8 group-hover:scale-110 group-hover:-rotate-3 transition-transform duration-300 shadow-sm">
+                        <svg class="w-12 h-12" fill="currentColor" viewBox="0 0 24 24"><path d="M20.71 5.63l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-3.12 3.12-1.93-1.91-1.41 1.41 1.42 1.42L3 16.25V21h4.75l8.92-8.92 1.42 1.42 1.41-1.41-1.92-1.92 3.12-3.12c.4-.4.4-1.03.01-1.42zM6.92 19L5 17.08l8.06-8.06 1.92 1.92L6.92 19z"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold">Art</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Outcomes Section -->
+    <section class="w-full flex justify-center py-24 bg-light overflow-hidden">
+        <div class="max-w-[1200px] w-full px-6 flex flex-col md:flex-row items-center gap-16">
+            <div class="md:w-1/2 relative flex justify-center">
+                <div class="relative w-[80%] aspect-[4/5]">
+                    <img src="assets/boy_yellow_polo_1778999821342.png" alt="Boy holding sign" class="w-full h-full rounded-[2.5rem] shadow-2xl object-cover relative z-10 border-8 border-white">
+                    <div class="absolute -bottom-10 -left-10 w-64 h-64 bg-brand rounded-full mix-blend-multiply opacity-20 blur-3xl z-0"></div>
+                </div>
+            </div>
+            <div class="md:w-1/2">
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-10 leading-tight">What will your child get after studying at Edudu?</h2>
+                <ul class="space-y-8">
+                    <li class="flex items-start bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                        <div class="bg-accent bg-opacity-10 rounded-full p-2 mr-5 mt-1 flex-shrink-0">
+                            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                        </div>
+                        <span class="text-xl text-gray-700 font-bold mt-1">Master program knowledge at school</span>
+                    </li>
+                    <li class="flex items-start bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                        <div class="bg-accent bg-opacity-10 rounded-full p-2 mr-5 mt-1 flex-shrink-0">
+                            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                        </div>
+                        <span class="text-xl text-gray-700 font-bold mt-1">The ability to criticize knowledge increases</span>
+                    </li>
+                    <li class="flex items-start bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                        <div class="bg-accent bg-opacity-10 rounded-full p-2 mr-5 mt-1 flex-shrink-0">
+                            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                        </div>
+                        <span class="text-xl text-gray-700 font-bold mt-1">Respond confidently when encountering difficult situations</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="w-full flex justify-center py-24 bg-white">
+        <div class="max-w-[1200px] w-full px-6">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-20 text-center">Why should you choose Edudu?</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="flex flex-col items-center text-center p-8">
+                    <div class="w-28 h-28 bg-purple-50 rounded-3xl flex items-center justify-center mb-8 text-accent shadow-sm transform hover:rotate-6 transition-transform">
+                        <svg class="w-14 h-14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Experienced teacher</h3>
+                    <p class="text-gray-500 text-lg leading-relaxed">100% of teachers have international teaching experience. Professional and dedicated.</p>
+                </div>
+                
+                <div class="flex flex-col items-center text-center p-8">
+                    <div class="w-28 h-28 bg-orange-50 rounded-3xl flex items-center justify-center mb-8 text-brand shadow-sm transform hover:-rotate-6 transition-transform">
+                        <svg class="w-14 h-14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Creative program</h3>
+                    <p class="text-gray-500 text-lg leading-relaxed">Modern creative syllabus designed specifically to stimulate continuous learning.</p>
+                </div>
+                
+                <div class="flex flex-col items-center text-center p-8">
+                    <div class="w-28 h-28 bg-red-50 rounded-3xl flex items-center justify-center mb-8 text-coral shadow-sm transform hover:rotate-6 transition-transform">
+                        <svg class="w-14 h-14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Appropriate cost</h3>
+                    <p class="text-gray-500 text-lg leading-relaxed">Flexible payment programs and very reasonable prices for all families.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classroom Mockup Section -->
+    <section class="w-full flex justify-center py-24 bg-light overflow-hidden">
+        <div class="max-w-[1200px] w-full px-6 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-6">What's in the class at Edudu?</h2>
+            <p class="text-gray-500 mb-12 max-w-2xl mx-auto text-lg">Online teacher interaction, continuous Q&A, and you can review lesson recordings at any time.</p>
+            
+            <a href="#" class="inline-block bg-brand text-dark font-bold px-10 py-4 rounded-full mb-20 text-lg hover:bg-yellow-400 hover:shadow-lg transition-all transform hover:-translate-y-1">Free trial lesson</a>
+            
+            <div class="relative max-w-5xl mx-auto rounded-3xl overflow-visible">
+                <img src="assets/classroom_mockup_1778999835757.png" alt="Interactive Classroom" class="w-full h-auto rounded-3xl shadow-2xl border-8 border-white object-cover">
+                
+                <!-- Floating Features Buttons -->
+                <div class="absolute -bottom-8 left-1/2 transform -translate-x-1/2 flex flex-wrap justify-center w-[110%] gap-4 md:gap-8 z-20">
+                    <div class="bg-white px-6 py-4 rounded-2xl shadow-xl font-bold flex items-center gap-4 border border-gray-100 cursor-pointer hover:-translate-y-2 transition-transform">
+                        <span class="w-12 h-12 rounded-full bg-orange-100 text-orange-500 flex items-center justify-center">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M9.383 3.076A1 1 0 0110 4v12a1 1 0 01-1.707.707L4.586 13H2a1 1 0 01-1-1V8a1 1 0 011-1h2.586l3.707-3.707a1 1 0 011.09-.217zM14.657 2.929a1 1 0 011.414 0A9.972 9.972 0 0119 10a9.972 9.972 0 01-2.929 7.071 1 1 0 01-1.414-1.414A7.971 7.971 0 0017 10c0-2.21-.894-4.208-2.343-5.657a1 1 0 010-1.414zm-2.829 2.828a1 1 0 011.415 0A5.983 5.983 0 0115 10a5.984 5.984 0 01-1.757 4.243 1 1 0 01-1.415-1.415A3.984 3.984 0 0013 10a3.983 3.983 0 00-1.172-2.828 1 1 0 010-1.415z" clip-rule="evenodd"></path></svg>
+                        </span>
+                        <span class="text-xl">Audio Classes</span>
+                    </div>
+                    
+                    <div class="bg-white px-6 py-4 rounded-2xl shadow-xl font-bold flex items-center gap-4 border border-gray-100 cursor-pointer hover:-translate-y-2 transition-transform">
+                        <span class="w-12 h-12 rounded-full bg-purple-100 text-accent flex items-center justify-center">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                        </span>
+                        <span class="text-xl">Live Classes</span>
+                    </div>
+                    
+                    <div class="bg-white px-6 py-4 rounded-2xl shadow-xl font-bold flex items-center gap-4 border border-gray-100 cursor-pointer hover:-translate-y-2 transition-transform">
+                        <span class="w-12 h-12 rounded-full bg-green-100 text-green-500 flex items-center justify-center">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"></path></svg>
+                        </span>
+                        <span class="text-xl">Recorded Class</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Spacer to account for absolute positioned buttons -->
+            <div class="h-16"></div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="w-full flex justify-center py-32 bg-cream">
+        <div class="max-w-[1200px] w-full px-6 relative">
+            <div class="text-center mb-24">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-dark">What students say about us</h2>
+            </div>
+            
+            <div class="flex flex-wrap lg:flex-nowrap justify-center gap-8 md:gap-10">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-[2rem] px-8 pb-10 pt-14 shadow-md w-full max-w-[360px] text-center relative hover:-translate-y-2 transition-transform duration-300">
+                    <img src="assets/avatar_1_1778999858589.png" alt="Student" class="w-24 h-24 rounded-full mx-auto absolute -top-12 left-1/2 transform -translate-x-1/2 border-[6px] border-white object-cover shadow-lg bg-gray-100">
+                    <h3 class="text-2xl font-bold mt-2 mb-2">Jassica Andrew</h3>
+                    <div class="flex justify-center text-brand mb-6 gap-1">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                    </div>
+                    <p class="text-gray-500 italic text-lg leading-relaxed">"I love Edudu so much! The classes are so fun and I'm learning a lot of cool things!"</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="bg-white rounded-[2rem] px-8 pb-10 pt-14 shadow-md w-full max-w-[360px] text-center relative hover:-translate-y-2 transition-transform duration-300">
+                    <img src="assets/avatar_2_1778999871932.png" alt="Student" class="w-24 h-24 rounded-full mx-auto absolute -top-12 left-1/2 transform -translate-x-1/2 border-[6px] border-white object-cover shadow-lg bg-gray-100">
+                    <h3 class="text-2xl font-bold mt-2 mb-2">Darlene Robertson</h3>
+                    <div class="flex justify-center text-brand mb-6 gap-1">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                    </div>
+                    <p class="text-gray-500 italic text-lg leading-relaxed">"The teachers are extremely friendly and the syllabus is so easy to follow. Highly recommend!"</p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="bg-white rounded-[2rem] px-8 pb-10 pt-14 shadow-md w-full max-w-[360px] text-center relative hover:-translate-y-2 transition-transform duration-300 hidden md:block">
+                    <img src="assets/avatar_3_1778999886563.png" alt="Student" class="w-24 h-24 rounded-full mx-auto absolute -top-12 left-1/2 transform -translate-x-1/2 border-[6px] border-white object-cover shadow-lg bg-gray-100">
+                    <h3 class="text-2xl font-bold mt-2 mb-2">Dianne Russell</h3>
+                    <div class="flex justify-center text-brand mb-6 gap-1">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                    </div>
+                    <p class="text-gray-500 italic text-lg leading-relaxed">"My daughter's grades have improved significantly since she started taking math classes on Edudu."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="w-full flex justify-center py-24 bg-white relative -mt-16 z-10">
+        <div class="max-w-[1200px] w-full px-6">
+            <div class="bg-dark rounded-[3rem] p-12 md:p-20 relative overflow-hidden flex flex-col items-center text-center shadow-2xl">
+                <!-- Decorative background elements -->
+                <div class="absolute top-0 right-0 w-64 h-64 bg-brand rounded-full mix-blend-multiply opacity-20 blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+                <div class="absolute bottom-0 left-0 w-64 h-64 bg-accent rounded-full mix-blend-multiply opacity-20 blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+                
+                <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-12 z-10 relative">Do you still have any questions?</h2>
+                
+                <div class="flex w-full max-w-2xl z-10 relative bg-white rounded-full p-2 shadow-lg">
+                    <input type="text" placeholder="Enter your phone number" class="flex-1 rounded-full px-8 py-4 outline-none text-dark font-semibold text-lg bg-transparent">
+                    <button class="bg-brand text-dark font-bold px-10 py-4 rounded-full hover:bg-yellow-400 transition-colors text-lg shadow-md">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="w-full bg-light flex justify-center pt-24 pb-12 border-t border-gray-200">
+        <div class="max-w-[1200px] w-full px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 lg:gap-8 mb-16">
+                <div class="lg:col-span-2">
+                    <span class="text-3xl font-extrabold text-brand flex items-center mb-6">
+                        <svg class="w-8 h-8 mr-2 text-brand" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zM12 20c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+                            <circle cx="9" cy="10" r="1.5" fill="#1F1C14"/>
+                            <circle cx="15" cy="10" r="1.5" fill="#1F1C14"/>
+                            <path d="M12 16c-1.5 0-2.5-1-2.5-1s1 2.5 2.5 2.5 2.5-2.5 2.5-2.5-1 1-2.5 1z" fill="#1F1C14"/>
+                        </svg>
+                        Edudu
+                    </span>
+                    <p class="text-gray-500 max-w-sm mb-8 text-lg">Giving every student the opportunity to access the best education and open the door to the world of knowledge.</p>
+                    <div class="flex gap-4 text-dark">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white flex items-center justify-center hover:bg-brand hover:text-white transition-colors shadow-sm"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white flex items-center justify-center hover:bg-brand hover:text-white transition-colors shadow-sm"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white flex items-center justify-center hover:bg-brand hover:text-white transition-colors shadow-sm"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-dark text-xl mb-6">Courses</h4>
+                    <ul class="space-y-4 text-gray-500 font-semibold">
+                        <li><a href="#" class="hover:text-brand transition-colors">Classroom courses</a></li>
+                        <li><a href="#" class="hover:text-brand transition-colors">Virtual classroom</a></li>
+                        <li><a href="#" class="hover:text-brand transition-colors">E-learning</a></li>
+                        <li><a href="#" class="hover:text-brand transition-colors">Video Courses</a></li>
+                        <li><a href="#" class="hover:text-brand transition-colors">Offline Courses</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-dark text-xl mb-6">Community</h4>
+                    <ul class="space-y-4 text-gray-500 font-semibold">
+                        <li><a href="#" class="hover:text-brand transition-colors">Learners</a></li>
+                        <li><a href="#" class="hover:text-brand transition-colors">Partners</a></li>
+                        <li><a href="#" class="hover:text-brand transition-colors">Developers</a></li>
+                        <li><a href="#" class="hover:text-brand transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-dark text-xl mb-6">Quick links</h4>
+                    <ul class="space-y-4 text-gray-500 font-semibold">
+                        <li><a href="#" class="hover:text-brand transition-colors">Home</a></li>
+                        <li><a href="#" class="hover:text-brand transition-colors">Professional Education</a></li>
+                        <li><a href="#" class="hover:text-brand transition-colors">Courses</a></li>
+                        <li><a href="#" class="hover:text-brand transition-colors">Admissions</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="text-center text-gray-400 text-sm pt-8 border-t border-gray-200 font-semibold">
+                &copy; 2026 Edudu. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
